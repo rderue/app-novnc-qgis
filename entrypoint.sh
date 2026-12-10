@@ -155,6 +155,16 @@ fi
 export DISPLAY="$VNC_DISPLAY"
 echo "[novnc] Xvnc ready on $VNC_DISPLAY (rfb unix:$VNC_SOCK)"
 
+
+
+# This will add an entry for fluxbox to open QGIS as maximized.
+mkdir -p "$HOME/.fluxbox"
+cat > "$HOME/.fluxbox/apps" <<'EOF'
+[app] (class=QGIS3) (title=.*QGIS$)
+  [Maximized]	{yes}
+[end]
+EOF
+
 # The desktop. fluxbox stays as the window manager (QGIS opens many dialogs
 # and docks), but QGIS is the session leader: quitting QGIS is the log-out and
 # ends the session -- and the Slurm job -- with status 0. fluxbox is critical:
