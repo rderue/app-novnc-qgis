@@ -160,7 +160,7 @@ echo "[novnc] Xvnc ready on $VNC_DISPLAY (rfb unix:$VNC_SOCK)"
 # This will add an entry for fluxbox to open QGIS as maximized.
 mkdir -p "$HOME/.fluxbox"
 cat > "$HOME/.fluxbox/apps" <<'EOF'
-[app] (class=QGIS3) (title=.*QGIS$)
+[app] (class=QGIS3) (title=.*QGIS.*)
   [Maximized]	{yes}
 [end]
 EOF
