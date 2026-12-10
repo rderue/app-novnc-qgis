@@ -33,7 +33,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN apt-get update && apt-get install -y --no-install-recommends \
         qgis qgis-plugin-grass python3-qgis \
         libgl1 libglx-mesa0 libgl1-mesa-dri \
-        fonts-dejavu-core \
+        fonts-dejavu-core fonts-open-sans \
     && rm -rf /var/lib/apt/lists/*
 
 # The cluster nodes are often offline: don't let PROJ try to fetch grids.
