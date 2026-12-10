@@ -173,7 +173,7 @@ fi
 # Third argument is the name /proc/<pid>/comm shows. Check it once with
 # `ps -o comm` in a test run; if Ubuntu's /usr/bin/qgis is a wrapper, use the
 # real binary's name here or start that binary directly.
-osp_spawn leader qgis qgis -- env -u OSP_APP_TOKEN qgis "${QGIS_ARGS[@]}"
+osp_spawn leader qgis qgis.bin -- env -u OSP_APP_TOKEN qgis "${QGIS_ARGS[@]}"
 
 # A terminal stays available but optional.
 osp_spawn helper xterm xterm -- env -u OSP_APP_TOKEN xterm -iconic -geometry 100x30+80+60
